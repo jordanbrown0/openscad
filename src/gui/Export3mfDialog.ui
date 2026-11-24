@@ -32,13 +32,13 @@
    <item>
     <widget class="QScrollArea" name="scrollArea">
      <property name="frameShape">
-      <enum>QFrame::NoFrame</enum>
+      <enum>QFrame::Shape::NoFrame</enum>
      </property>
      <property name="widgetResizable">
       <bool>true</bool>
      </property>
      <property name="alignment">
-      <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+      <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignTop</set>
      </property>
      <widget class="QWidget" name="scrollAreaWidgetContents">
       <property name="geometry">
@@ -46,7 +46,7 @@
         <x>0</x>
         <y>0</y>
         <width>683</width>
-        <height>669</height>
+        <height>670</height>
        </rect>
       </property>
       <layout class="QGridLayout" name="gridLayout_4" rowstretch="0,0,0,1" columnstretch="1,1">
@@ -228,7 +228,7 @@
                </size>
               </property>
               <property name="frameShape">
-               <enum>QFrame::Box</enum>
+               <enum>QFrame::Shape::Box</enum>
               </property>
               <property name="lineWidth">
                <number>2</number>
@@ -244,8 +244,7 @@
                <string>...</string>
               </property>
               <property name="icon">
-               <iconset theme="chokusen-undo">
-                <normaloff>.</normaloff>.</iconset>
+               <iconset theme="chokusen-undo"/>
               </property>
              </widget>
             </item>
@@ -261,7 +260,7 @@
           <item row="1" column="0">
            <spacer name="verticalSpacerColors">
             <property name="orientation">
-             <enum>Qt::Vertical</enum>
+             <enum>Qt::Orientation::Vertical</enum>
             </property>
             <property name="sizeHint" stdset="0">
              <size>
@@ -289,13 +288,13 @@
              <string>The fields Title, Application and CreationDate are always filled in the exported file when meta data is enabled.</string>
             </property>
             <property name="textFormat">
-             <enum>Qt::PlainText</enum>
+             <enum>Qt::TextFormat::PlainText</enum>
             </property>
             <property name="wordWrap">
              <bool>true</bool>
             </property>
             <property name="textInteractionFlags">
-             <set>Qt::LinksAccessibleByMouse|Qt::TextSelectableByMouse</set>
+             <set>Qt::TextInteractionFlag::LinksAccessibleByMouse|Qt::TextInteractionFlag::TextSelectableByMouse</set>
             </property>
            </widget>
           </item>
@@ -484,7 +483,7 @@
           <item row="1" column="1">
            <widget class="QSpinBox" name="spinBoxDecimalPrecision">
             <property name="alignment">
-             <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+             <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter</set>
             </property>
             <property name="minimum">
              <number>1</number>
@@ -500,7 +499,7 @@
           <item row="0" column="3">
            <spacer name="horizontalSpacer">
             <property name="orientation">
-             <enum>Qt::Horizontal</enum>
+             <enum>Qt::Orientation::Horizontal</enum>
             </property>
             <property name="sizeHint" stdset="0">
              <size>
@@ -519,8 +518,7 @@
              <string>...</string>
             </property>
             <property name="icon">
-             <iconset theme="chokusen-undo">
-              <normaloff>.</normaloff>.</iconset>
+             <iconset theme="chokusen-undo"/>
             </property>
            </widget>
           </item>
@@ -530,7 +528,7 @@
        <item row="3" column="0" colspan="2">
         <spacer name="verticalSpacer">
          <property name="orientation">
-          <enum>Qt::Vertical</enum>
+          <enum>Qt::Orientation::Vertical</enum>
          </property>
          <property name="sizeHint" stdset="0">
           <size>
@@ -559,7 +557,7 @@
      <item>
       <spacer name="horizontalSpacerButtons">
        <property name="orientation">
-        <enum>Qt::Horizontal</enum>
+        <enum>Qt::Orientation::Horizontal</enum>
        </property>
        <property name="sizeHint" stdset="0">
         <size>
@@ -658,7 +656,7 @@
   </connection>
  </connections>
  <buttongroups>
-  <buttongroup name="buttonGroupUnit"/>
   <buttongroup name="buttonGroupColors"/>
+  <buttongroup name="buttonGroupUnit"/>
  </buttongroups>
 </ui>

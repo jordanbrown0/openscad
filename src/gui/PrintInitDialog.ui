@@ -23,7 +23,7 @@
       </size>
      </property>
      <property name="focusPolicy">
-      <enum>Qt::NoFocus</enum>
+      <enum>Qt::FocusPolicy::NoFocus</enum>
      </property>
      <property name="readOnly">
       <bool>true</bool>
@@ -57,7 +57,7 @@
           <item>
            <widget class="QPushButton" name="pushButtonLocalApplication">
             <property name="focusPolicy">
-             <enum>Qt::TabFocus</enum>
+             <enum>Qt::FocusPolicy::TabFocus</enum>
             </property>
             <property name="text">
              <string>Run local Application</string>
@@ -76,7 +76,7 @@
           <item>
            <widget class="QPushButton" name="pushButtonOctoPrint">
             <property name="focusPolicy">
-             <enum>Qt::TabFocus</enum>
+             <enum>Qt::FocusPolicy::TabFocus</enum>
             </property>
             <property name="text">
              <string>OctoPrint</string>
@@ -97,7 +97,7 @@
         <item>
          <spacer name="horizontalSpacerPrintService">
           <property name="orientation">
-           <enum>Qt::Horizontal</enum>
+           <enum>Qt::Orientation::Horizontal</enum>
           </property>
           <property name="sizeHint" stdset="0">
            <size>
@@ -124,7 +124,7 @@
         <item>
          <spacer name="horizontalSpacerFileFormat">
           <property name="orientation">
-           <enum>Qt::Horizontal</enum>
+           <enum>Qt::Orientation::Horizontal</enum>
           </property>
           <property name="sizeHint" stdset="0">
            <size>
@@ -161,7 +161,7 @@
      <item>
       <spacer name="horizontalSpacerButtons">
        <property name="orientation">
-        <enum>Qt::Horizontal</enum>
+        <enum>Qt::Orientation::Horizontal</enum>
        </property>
        <property name="sizeHint" stdset="0">
         <size>

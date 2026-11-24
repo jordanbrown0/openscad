@@ -44,7 +44,7 @@
            </size>
           </property>
           <property name="frameShape">
-           <enum>QFrame::Box</enum>
+           <enum>QFrame::Shape::Box</enum>
           </property>
           <property name="lineWidth">
            <number>2</number>
@@ -60,8 +60,7 @@
            <string>...</string>
           </property>
           <property name="icon">
-           <iconset theme="chokusen-undo">
-           <normaloff>.</normaloff>.</iconset>
+           <iconset theme="chokusen-undo"/>
           </property>
          </widget>
         </item>
@@ -98,7 +97,7 @@
            </size>
           </property>
           <property name="frameShape">
-           <enum>QFrame::Box</enum>
+           <enum>QFrame::Shape::Box</enum>
           </property>
           <property name="lineWidth">
            <number>2</number>
@@ -114,8 +113,7 @@
            <string>...</string>
           </property>
           <property name="icon">
-           <iconset theme="chokusen-undo">
-           <normaloff>.</normaloff>.</iconset>
+           <iconset theme="chokusen-undo"/>
           </property>
          </widget>
         </item>
@@ -140,7 +138,7 @@
         <item>
          <widget class="QDoubleSpinBox" name="doubleSpinBoxStrokeWidth">
           <property name="alignment">
-           <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+           <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter</set>
           </property>
           <property name="suffix">
            <string> mm</string>
@@ -149,16 +147,16 @@
            <number>2</number>
           </property>
           <property name="minimum">
-           <double>0.01</double>
+           <double>0.010000000000000</double>
           </property>
           <property name="maximum">
-           <double>10.00</double>
+           <double>10.000000000000000</double>
           </property>
           <property name="singleStep">
-           <double>0.10</double>
+           <double>0.100000000000000</double>
           </property>
           <property name="value">
-           <double>0.35</double>
+           <double>0.350000000000000</double>
           </property>
          </widget>
         </item>
@@ -168,8 +166,7 @@
            <string>...</string>
           </property>
           <property name="icon">
-           <iconset theme="chokusen-undo">
-           <normaloff>.</normaloff>.</iconset>
+           <iconset theme="chokusen-undo"/>
           </property>
          </widget>
         </item>
@@ -183,7 +180,7 @@
      <item>
       <spacer name="horizontalSpacerDialogButtons">
        <property name="orientation">
-        <enum>Qt::Horizontal</enum>
+        <enum>Qt::Orientation::Horizontal</enum>
        </property>
        <property name="sizeHint" stdset="0">
         <size>
@@ -233,12 +230,32 @@
    <signal>clicked()</signal>
    <receiver>ExportSvgDialog</receiver>
    <slot>accept()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>20</x>
+     <y>20</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>20</x>
+     <y>20</y>
+    </hint>
+   </hints>
   </connection>
   <connection>
    <sender>pushButtonCancel</sender>
    <signal>clicked()</signal>
    <receiver>ExportSvgDialog</receiver>
    <slot>reject()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>20</x>
+     <y>20</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>20</x>
+     <y>20</y>
+    </hint>
+   </hints>
   </connection>
  </connections>
-</ui> 
+</ui>

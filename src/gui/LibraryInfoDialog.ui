@@ -15,7 +15,7 @@
   </property>
   <layout class="QGridLayout" name="gridLayout">
    <property name="sizeConstraint">
-    <enum>QLayout::SetDefaultConstraint</enum>
+    <enum>QLayout::SizeConstraint::SetDefaultConstraint</enum>
    </property>
    <property name="verticalSpacing">
     <number>6</number>
@@ -52,7 +52,7 @@
      </property>
     </widget>
    </item>
-   <item row="2" column="0" alignment="Qt::AlignRight">
+   <item row="2" column="0" alignment="Qt::AlignmentFlag::AlignRight">
     <widget class="QPushButton" name="okButton">
      <property name="sizePolicy">
       <sizepolicy hsizetype="Fixed" vsizetype="Fixed">

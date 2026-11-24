@@ -34,9 +34,9 @@
    </item>
    <item>
     <widget class="QComboBox" name="comboBox">
-       <property name="focusPolicy">
-        <enum>Qt::StrongFocus</enum>
-       </property>
+     <property name="focusPolicy">
+      <enum>Qt::FocusPolicy::StrongFocus</enum>
+     </property>
     </widget>
    </item>
   </layout>

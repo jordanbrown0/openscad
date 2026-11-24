@@ -31,7 +31,7 @@
         <x>0</x>
         <y>0</y>
         <width>764</width>
-        <height>593</height>
+        <height>752</height>
        </rect>
       </property>
       <layout class="QGridLayout" name="gridLayout" columnstretch="1,1">
@@ -144,7 +144,7 @@
           <item>
            <spacer name="verticalSpacer">
             <property name="orientation">
-             <enum>Qt::Vertical</enum>
+             <enum>Qt::Orientation::Vertical</enum>
             </property>
             <property name="sizeHint" stdset="0">
              <size>
@@ -524,7 +524,7 @@
                </size>
               </property>
               <property name="frameShape">
-               <enum>QFrame::Box</enum>
+               <enum>QFrame::Shape::Box</enum>
               </property>
               <property name="lineWidth">
                <number>2</number>
@@ -540,8 +540,7 @@
                <string>...</string>
               </property>
               <property name="icon">
-               <iconset theme="chokusen-undo">
-                <normaloff>.</normaloff>.</iconset>
+               <iconset theme="chokusen-undo"/>
               </property>
              </widget>
             </item>
@@ -581,7 +580,7 @@
                </size>
               </property>
               <property name="frameShape">
-               <enum>QFrame::Box</enum>
+               <enum>QFrame::Shape::Box</enum>
               </property>
               <property name="lineWidth">
                <number>2</number>
@@ -597,8 +596,7 @@
                <string>...</string>
               </property>
               <property name="icon">
-               <iconset theme="chokusen-undo">
-                <normaloff>.</normaloff>.</iconset>
+               <iconset theme="chokusen-undo"/>
               </property>
              </widget>
             </item>
@@ -626,7 +624,7 @@
             <item>
              <widget class="QDoubleSpinBox" name="doubleSpinBoxStrokeWidth">
               <property name="alignment">
-               <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+               <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter</set>
               </property>
               <property name="suffix">
                <string> mm</string>
@@ -635,16 +633,16 @@
                <number>2</number>
               </property>
               <property name="minimum">
-               <double>0.01</double>
+               <double>0.010000000000000</double>
               </property>
               <property name="maximum">
-               <double>10.00</double>
+               <double>10.000000000000000</double>
               </property>
               <property name="singleStep">
-               <double>0.10</double>
+               <double>0.100000000000000</double>
               </property>
               <property name="value">
-               <double>0.35</double>
+               <double>0.350000000000000</double>
               </property>
              </widget>
             </item>
@@ -654,8 +652,7 @@
                <string>...</string>
               </property>
               <property name="icon">
-               <iconset theme="chokusen-undo">
-                <normaloff>.</normaloff>.</iconset>
+               <iconset theme="chokusen-undo"/>
               </property>
              </widget>
             </item>
@@ -667,7 +664,7 @@
        <item row="4" column="0" colspan="2">
         <spacer name="verticalSpacerPdfDialog">
          <property name="orientation">
-          <enum>Qt::Vertical</enum>
+          <enum>Qt::Orientation::Vertical</enum>
          </property>
          <property name="sizeHint" stdset="0">
           <size>
@@ -696,7 +693,7 @@
      <item>
       <spacer name="horizontalSpacerDialogButtons">
        <property name="orientation">
-        <enum>Qt::Horizontal</enum>
+        <enum>Qt::Orientation::Horizontal</enum>
        </property>
        <property name="sizeHint" stdset="0">
         <size>
@@ -804,8 +801,8 @@
   </connection>
  </connections>
  <buttongroups>
-  <buttongroup name="buttonGroupOrientation"/>
-  <buttongroup name="buttonGroupPaperSize"/>
   <buttongroup name="buttonGroupGridSize"/>
+  <buttongroup name="buttonGroupPaperSize"/>
+  <buttongroup name="buttonGroupOrientation"/>
  </buttongroups>
 </ui>

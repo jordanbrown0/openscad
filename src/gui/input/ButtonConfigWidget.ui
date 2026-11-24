@@ -32,12 +32,12 @@
       <property name="geometry">
        <rect>
         <x>0</x>
-        <y>-198</y>
+        <y>0</y>
         <width>422</width>
-        <height>830</height>
+        <height>806</height>
        </rect>
       </property>
-      <layout class="QGridLayout" name="gridLayout_8" columnstretch="0,0,0,0,0">
+      <layout class="QGridLayout" name="gridLayout_8" columnstretch="0,0,0">
        <item row="35" column="0">
         <widget class="QLabel" name="labelInputButton19">
          <property name="text">
@@ -62,7 +62,7 @@
        <item row="40" column="0">
         <spacer name="verticalSpacerButtonConfig">
          <property name="orientation">
-          <enum>Qt::Vertical</enum>
+          <enum>Qt::Orientation::Vertical</enum>
          </property>
          <property name="sizeHint" stdset="0">
           <size>
@@ -152,7 +152,7 @@
        <item row="40" column="2">
         <spacer name="horizontalSpacerButtonConfig">
          <property name="orientation">
-          <enum>Qt::Horizontal</enum>
+          <enum>Qt::Orientation::Horizontal</enum>
          </property>
          <property name="sizeHint" stdset="0">
           <size>

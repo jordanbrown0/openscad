@@ -44,7 +44,7 @@
      <item>
       <widget class="QComboBox" name="comboBoxDetails">
        <property name="focusPolicy">
-        <enum>Qt::StrongFocus</enum>
+        <enum>Qt::FocusPolicy::StrongFocus</enum>
        </property>
        <item>
         <property name="text">
@@ -81,7 +81,7 @@
         </sizepolicy>
        </property>
        <property name="focusPolicy">
-        <enum>Qt::StrongFocus</enum>
+        <enum>Qt::FocusPolicy::StrongFocus</enum>
        </property>
        <property name="toolTip">
         <string>preset selection</string>
@@ -90,7 +90,7 @@
         <bool>false</bool>
        </property>
        <property name="insertPolicy">
-        <enum>QComboBox::InsertAtCurrent</enum>
+        <enum>QComboBox::InsertPolicy::InsertAtCurrent</enum>
        </property>
        <property name="duplicatesEnabled">
         <bool>true</bool>
@@ -188,7 +188,7 @@
         <string>...</string>
        </property>
        <property name="popupMode">
-        <enum>QToolButton::InstantPopup</enum>
+        <enum>QToolButton::ToolButtonPopupMode::InstantPopup</enum>
        </property>
       </widget>
      </item>
@@ -197,16 +197,16 @@
    <item>
     <widget class="QScrollArea" name="scrollArea">
      <property name="focusPolicy">
-      <enum>Qt::StrongFocus</enum>
+      <enum>Qt::FocusPolicy::StrongFocus</enum>
      </property>
      <property name="horizontalScrollBarPolicy">
-      <enum>Qt::ScrollBarAlwaysOff</enum>
+      <enum>Qt::ScrollBarPolicy::ScrollBarAlwaysOff</enum>
      </property>
      <property name="widgetResizable">
       <bool>true</bool>
      </property>
      <property name="alignment">
-      <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+      <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignTop</set>
      </property>
      <widget class="QWidget" name="scrollAreaWidgetContents">
       <property name="geometry">
@@ -214,14 +214,14 @@
         <x>0</x>
         <y>0</y>
         <width>411</width>
-        <height>524</height>
+        <height>518</height>
        </rect>
       </property>
       <layout class="QVBoxLayout" name="verticalLayout_2">
        <property name="spacing">
         <number>0</number>
        </property>
-       <property name="margin">
+       <property name="margin" stdset="0">
         <number>0</number>
        </property>
       </layout>
