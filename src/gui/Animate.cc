@@ -24,12 +24,13 @@ Animate::Animate(QWidget *parent) : QWidget(parent)
   setupUi(this);
   initGUI();
 
-  const auto width = animateParameters->minimumSizeHint().width();
-  const auto margins = layout()->contentsMargins();
-  const auto scrollMargins = scrollAreaWidgetContents->layout()->contentsMargins();
-  const auto parameterMargins = animateParameters->layout()->contentsMargins();
-  initMinWidth = width + margins.left() + margins.right() + scrollMargins.left() +
-                 scrollMargins.right() + parameterMargins.left() + parameterMargins.right();
+  // With this usage, initMinWidth gets the initial width of the widget, the
+  // width as it was laid out, not the minimum acceptable.  This implies that you
+  // should layout as compactly as acceptable, and stretch from there.  Perhaps
+  // this should be renamed, or perhaps we should do more work to figure out the minimum.
+  // One might think QWidget.minimumSizeHint(), but that's coming up with a silly answer,
+  // suggesting that we haven't got the widget metadata quite right.
+  initMinWidth = sizeHint().width();
 }
 
 void Animate::initGUI()
@@ -260,8 +261,8 @@ int Animate::nextFrame()
 
 void Animate::resizeEvent(QResizeEvent *event)
 {
-  auto layoutParameters = dynamic_cast<QBoxLayout *>(animateParameters->layout());
-  auto layoutButtons = dynamic_cast<QBoxLayout *>(animateButtons->layout());
+  auto layoutParameters = dynamic_cast<QBoxLayout *>(animateParameterLayout);
+  auto layoutButtons = dynamic_cast<QBoxLayout *>(animateButtonLayout);
 
   if (layoutParameters && layoutButtons) {
     if (layoutParameters->direction() == QBoxLayout::LeftToRight) {

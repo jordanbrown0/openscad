@@ -75,7 +75,7 @@
       </property>
       <layout class="QVBoxLayout" name="verticalLayout_2">
        <item>
-        <layout class="QHBoxLayout" name="horizontalLayout">
+        <layout class="QHBoxLayout" name="animateParameterLayout">
          <item>
           <spacer name="horizontalSpacer_1">
            <property name="orientation">
@@ -253,7 +253,7 @@
         </layout>
        </item>
        <item>
-        <layout class="QHBoxLayout" name="horizontalLayout_2">
+        <layout class="QHBoxLayout" name="animateButtonLayout">
          <item>
           <spacer name="horizontalSpacer">
            <property name="orientation">
